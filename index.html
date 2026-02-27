@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>T-Rex Dino</title>
+  <meta name="description" content="T-Rex Dino chạy bằng HTML/CSS/JS và deploy miễn phí trên GitHub Pages." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=Rajdhani:wght@400;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+  <main class="app">
+    <h1>T-REX DINO</h1>
+
+    <section class="hud" aria-label="Điểm số">
+      <p id="score">Score: 0</p>
+      <p id="high-score">High Score: 0</p>
+    </section>
+
+    <canvas id="game" width="900" height="260" aria-label="Sân chơi T-Rex Dino"></canvas>
+
+    <p id="status" class="status">
+      Nhấn <strong>Space</strong> hoặc <strong>↑</strong> để bắt đầu và nhảy.
+    </p>
+
+    <button id="jump-btn" type="button" aria-label="Nhảy">Jump</button>
+  </main>
+
+  <footer>
+    <p>Deploy free với GitHub Pages.</p>
+  </footer>
+
+  <script src="./script.js"></script>
+</body>
+</html>
